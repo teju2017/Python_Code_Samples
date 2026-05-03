@@ -1,0 +1,3 @@
+### Below cosmos DB creation using the Azure CLI 
+
+az deployment group create --name MyDeploymentName --resource-group Bucket_list --template-file P:\GITPROJECTS\template\template.json --parameters P:\GITPROJECTS\template\parameters.json
